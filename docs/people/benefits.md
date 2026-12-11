@@ -14,7 +14,7 @@ Flexpa is a remote-first organization but we acknowledge that everyone’s work 
 
 **💰 Money Matters**&#x20;
 
-Flexpa offers employer-sponsored retirement plans along with a generous employer contribution match for full-time employees. We partner with Guideline for plans in the US and CommonWealth for plans in Canada.
+Flexpa offers employer-sponsored retirement plans along with a generous employer contribution match for full-time employees. We partner with Guideline for plans in the US and CommonWealth for plans in Canada. U.S. employees can also get up to $2,500 a year from Flexpa into their kids' Trump Accounts.
 
 
 
